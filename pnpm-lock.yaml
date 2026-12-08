@@ -22,8 +22,8 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@netlify/netlify-plugin-netlify-extension':
-        specifier: ^1.2.3
-        version: 1.2.3
+        specifier: ^1.2.4
+        version: 1.2.4
       '@tsconfig/node18':
         specifier: ^18.2.4
         version: 18.2.8
@@ -1433,8 +1433,8 @@ packages:
   '@netlify/netlify-design-tokens@7.1.0':
     resolution: {integrity: sha512-Rh88/9yMquQuHmsmHn/fip6QOWsLp21sCuPK9wYLJ3uScS8HagXfgDXGeYvaStURn8bhtG8hY1tyDbfbgy3+IA==}
 
-  '@netlify/netlify-plugin-netlify-extension@1.2.3':
-    resolution: {integrity: sha512-du/XIHm/2tEg7ipFaxzHTbnvPb6PJlu5sV69ytFbGaHQEBFhmnU8FrVeO0F+XH4/prx3m/+p6bdNv30FTW8g1Q==}
+  '@netlify/netlify-plugin-netlify-extension@1.2.4':
+    resolution: {integrity: sha512-8drI+BLZ/ovC4BtU/j26Mj41D+Day3Y+PCWqxEOE5/fGP8m3DcIR1eIKO5kEKT/2vqKTh8V3eAPEJdFmMDVRnA==}
 
   '@netlify/open-api@2.36.0':
     resolution: {integrity: sha512-cxdjUkHh0/SLvPusCFOmIoKpXdfvom+cpBT/bUrP2oxxH1htWgJ59GGuu/pJGEU+xhKpPotr+TSJl00u7ktIhg==}
@@ -8616,7 +8616,7 @@ snapshots:
 
   '@netlify/netlify-design-tokens@7.1.0': {}
 
-  '@netlify/netlify-plugin-netlify-extension@1.2.3':
+  '@netlify/netlify-plugin-netlify-extension@1.2.4':
     dependencies:
       moize: 6.1.6
       outdent: 0.8.0
